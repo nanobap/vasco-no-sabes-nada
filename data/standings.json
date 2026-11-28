@@ -1,5 +1,5 @@
 {
-  "fetchedAtUtc": "2026-11-28T16:53:13.841Z",
+  "fetchedAtUtc": "2026-11-28T23:41:02.273Z",
   "source": "Wikipedia (es), CC BY-SA 4.0",
   "tables": [
     {
@@ -3485,7 +3485,7 @@
             "GF": "56",
             "GC": "47",
             "Dif": "+9",
-            "Clasificación 2027": "Segunda ronda clasificatoria de la Copa Libertadores"
+            "Clasificación 2027": ""
           }
         },
         {
@@ -3504,7 +3504,7 @@
             "GF": "50",
             "GC": "46",
             "Dif": "+4",
-            "Clasificación 2027": ""
+            "Clasificación 2027": "Segunda ronda clasificatoria de la Copa Libertadores"
           }
         },
         {
@@ -3523,7 +3523,7 @@
             "GF": "45",
             "GC": "41",
             "Dif": "+4",
-            "Clasificación 2027": "Fase de grupos de la Copa Sudamericana"
+            "Clasificación 2027": ""
           }
         },
         {
@@ -3542,7 +3542,7 @@
             "GF": "46",
             "GC": "41",
             "Dif": "+5",
-            "Clasificación 2027": ""
+            "Clasificación 2027": "Fase de grupos de la Copa Sudamericana"
           }
         },
         {
@@ -3775,7 +3775,7 @@
         }
       ],
       "sourceUrl": "https://es.wikipedia.org/wiki/Campeonato_Brasile%C3%B1o_de_F%C3%BAtbol_Serie_A_2026",
-      "revision": 176495876
+      "revision": 176509017
     },
     {
       "key": "arg-anual",
