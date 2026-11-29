@@ -1,5 +1,5 @@
 {
-  "fetchedAtUtc": "2026-11-28T23:41:02.273Z",
+  "fetchedAtUtc": "2026-11-29T07:25:59.981Z",
   "source": "Wikipedia (es), CC BY-SA 4.0",
   "tables": [
     {
@@ -3492,18 +3492,18 @@
           "pos": 6,
           "team": "Bahia",
           "teamId": "bahia",
-          "pts": "54",
-          "pj": "36",
-          "dif": "+4",
+          "pts": "57",
+          "pj": "37",
+          "dif": "+5",
           "values": {
-            "Pts": "54",
-            "PJ": "36",
-            "G": "14",
+            "Pts": "57",
+            "PJ": "37",
+            "G": "15",
             "E": "12",
             "P": "10",
-            "GF": "50",
-            "GC": "46",
-            "Dif": "+4",
+            "GF": "52",
+            "GC": "47",
+            "Dif": "+5",
             "Clasificación 2027": "Segunda ronda clasificatoria de la Copa Libertadores"
           }
         },
@@ -3645,17 +3645,17 @@
           "team": "Botafogo",
           "teamId": "botafogo",
           "pts": "43",
-          "pj": "36",
-          "dif": "−11",
+          "pj": "37",
+          "dif": "−12",
           "values": {
             "Pts": "43",
-            "PJ": "36",
+            "PJ": "37",
             "G": "11",
             "E": "10",
-            "P": "15",
-            "GF": "47",
-            "GC": "58",
-            "Dif": "−11",
+            "P": "16",
+            "GF": "48",
+            "GC": "60",
+            "Dif": "−12",
             "Clasificación 2027": ""
           }
         },
@@ -3775,7 +3775,7 @@
         }
       ],
       "sourceUrl": "https://es.wikipedia.org/wiki/Campeonato_Brasile%C3%B1o_de_F%C3%BAtbol_Serie_A_2026",
-      "revision": 176509017
+      "revision": 176511854
     },
     {
       "key": "arg-anual",
@@ -4338,7 +4338,7 @@
         }
       ],
       "sourceUrl": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2026_(Argentina)",
-      "revision": 176490919
+      "revision": 176512352
     },
     {
       "key": "arg-clausura-a",
@@ -4631,7 +4631,7 @@
         }
       ],
       "sourceUrl": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2026_(Argentina)",
-      "revision": 176490919
+      "revision": 176512352
     },
     {
       "key": "arg-clausura-b",
@@ -4924,7 +4924,7 @@
         }
       ],
       "sourceUrl": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2026_(Argentina)",
-      "revision": 176490919
+      "revision": 176512352
     }
   ]
 }
