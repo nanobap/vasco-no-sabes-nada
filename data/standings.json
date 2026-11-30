@@ -1,5 +1,5 @@
 {
-  "fetchedAtUtc": "2026-11-29T16:57:07.298Z",
+  "fetchedAtUtc": "2026-11-30T00:13:48.968Z",
   "source": "Wikipedia (es), CC BY-SA 4.0",
   "tables": [
     {
@@ -3397,17 +3397,17 @@
           "pos": 1,
           "team": "Flamengo",
           "teamId": "flamengo",
-          "pts": "80",
-          "pj": "36",
+          "pts": "81",
+          "pj": "37",
           "dif": "+43",
           "values": {
-            "Pts": "80",
-            "PJ": "36",
+            "Pts": "81",
+            "PJ": "37",
             "G": "24",
-            "E": "8",
+            "E": "9",
             "P": "4",
-            "GF": "74",
-            "GC": "31",
+            "GF": "76",
+            "GC": "33",
             "Dif": "+43",
             "Clasificación 2027": "Fase de grupos de la Copa Libertadores"
           }
@@ -3474,17 +3474,17 @@
           "team": "Athletico Paranaense",
           "teamId": "athletico-pr",
           "pts": "57",
-          "pj": "36",
-          "dif": "+9",
+          "pj": "37",
+          "dif": "+6",
           "values": {
             "Pts": "57",
-            "PJ": "36",
+            "PJ": "37",
             "G": "16",
             "E": "9",
-            "P": "11",
+            "P": "12",
             "GF": "56",
-            "GC": "47",
-            "Dif": "+9",
+            "GC": "50",
+            "Dif": "+6",
             "Clasificación 2027": ""
           }
         },
@@ -3509,6 +3509,25 @@
         },
         {
           "pos": 7,
+          "team": "Santos",
+          "teamId": null,
+          "pts": "53",
+          "pj": "37",
+          "dif": "+1",
+          "values": {
+            "Pts": "53",
+            "PJ": "37",
+            "G": "14",
+            "E": "11",
+            "P": "12",
+            "GF": "54",
+            "GC": "53",
+            "Dif": "+1",
+            "Clasificación 2027": ""
+          }
+        },
+        {
+          "pos": 8,
           "team": "Atlético Mineiro",
           "teamId": "atletico-mineiro",
           "pts": "52",
@@ -3523,44 +3542,25 @@
             "GF": "45",
             "GC": "41",
             "Dif": "+4",
-            "Clasificación 2027": ""
-          }
-        },
-        {
-          "pos": 8,
-          "team": "Bragantino",
-          "teamId": null,
-          "pts": "50",
-          "pj": "36",
-          "dif": "+5",
-          "values": {
-            "Pts": "50",
-            "PJ": "36",
-            "G": "14",
-            "E": "8",
-            "P": "14",
-            "GF": "46",
-            "GC": "41",
-            "Dif": "+5",
             "Clasificación 2027": "Fase de grupos de la Copa Sudamericana"
           }
         },
         {
           "pos": 9,
-          "team": "Santos",
+          "team": "Bragantino",
           "teamId": null,
           "pts": "50",
-          "pj": "36",
-          "dif": "0",
+          "pj": "37",
+          "dif": "+4",
           "values": {
             "Pts": "50",
-            "PJ": "36",
-            "G": "13",
-            "E": "11",
-            "P": "12",
-            "GF": "51",
-            "GC": "51",
-            "Dif": "0",
+            "PJ": "37",
+            "G": "14",
+            "E": "8",
+            "P": "15",
+            "GF": "46",
+            "GC": "42",
+            "Dif": "+4",
             "Clasificación 2027": ""
           }
         },
@@ -3606,17 +3606,17 @@
           "pos": 12,
           "team": "Coritiba",
           "teamId": "coritiba",
-          "pts": "45",
-          "pj": "36",
+          "pts": "46",
+          "pj": "37",
           "dif": "−11",
           "values": {
-            "Pts": "45",
-            "PJ": "36",
+            "Pts": "46",
+            "PJ": "37",
             "G": "12",
-            "E": "9",
+            "E": "10",
             "P": "15",
-            "GF": "41",
-            "GC": "52",
+            "GF": "43",
+            "GC": "54",
             "Dif": "−11",
             "Clasificación 2027": ""
           }
@@ -3626,22 +3626,60 @@
           "team": "Vitória",
           "teamId": null,
           "pts": "44",
-          "pj": "36",
-          "dif": "−12",
+          "pj": "37",
+          "dif": "−13",
           "values": {
             "Pts": "44",
-            "PJ": "36",
+            "PJ": "37",
             "G": "12",
             "E": "8",
-            "P": "16",
-            "GF": "42",
-            "GC": "54",
-            "Dif": "−12",
+            "P": "17",
+            "GF": "44",
+            "GC": "57",
+            "Dif": "−13",
             "Clasificación 2027": ""
           }
         },
         {
           "pos": 14,
+          "team": "Corinthians",
+          "teamId": "corinthians",
+          "pts": "44",
+          "pj": "37",
+          "dif": "0",
+          "values": {
+            "Pts": "44",
+            "PJ": "37",
+            "G": "11",
+            "E": "11",
+            "P": "15",
+            "GF": "44",
+            "GC": "44",
+            "Dif": "0",
+            "Clasificación 2027": ""
+          }
+        },
+        {
+          "pos": 15,
+          "team": "Mirassol",
+          "teamId": "mirassol",
+          "pts": "44",
+          "pj": "37",
+          "dif": "−7",
+          "values": {
+            "Pts": "44",
+            "PJ": "37",
+            "G": "11",
+            "E": "11",
+            "P": "15",
+            "GF": "42",
+            "GC": "49",
+            "Dif": "−7",
+            "Clasificación 2027": ""
+          }
+        },
+        {
+          "pos": 16,
           "team": "Botafogo",
           "teamId": "botafogo",
           "pts": "43",
@@ -3660,78 +3698,40 @@
           }
         },
         {
-          "pos": 15,
-          "team": "Corinthians",
-          "teamId": "corinthians",
+          "pos": 17,
+          "team": "Internacional",
+          "teamId": "internacional",
           "pts": "41",
-          "pj": "36",
-          "dif": "−2",
-          "values": {
-            "Pts": "41",
-            "PJ": "36",
-            "G": "10",
-            "E": "11",
-            "P": "15",
-            "GF": "41",
-            "GC": "43",
-            "Dif": "−2",
-            "Clasificación 2027": ""
-          }
-        },
-        {
-          "pos": 16,
-          "team": "Grêmio",
-          "teamId": "gremio",
-          "pts": "41",
-          "pj": "36",
+          "pj": "37",
           "dif": "−7",
           "values": {
             "Pts": "41",
-            "PJ": "36",
+            "PJ": "37",
             "G": "10",
             "E": "11",
-            "P": "15",
-            "GF": "40",
-            "GC": "47",
-            "Dif": "−7",
-            "Clasificación 2027": ""
-          }
-        },
-        {
-          "pos": 17,
-          "team": "Mirassol",
-          "teamId": "mirassol",
-          "pts": "41",
-          "pj": "36",
-          "dif": "−10",
-          "values": {
-            "Pts": "41",
-            "PJ": "36",
-            "G": "10",
-            "E": "11",
-            "P": "15",
-            "GF": "39",
+            "P": "16",
+            "GF": "42",
             "GC": "49",
-            "Dif": "−10",
+            "Dif": "−7",
             "Clasificación 2027": "Descenso a la Brasileirão Superbet"
           }
         },
         {
           "pos": 18,
-          "team": "Internacional",
-          "teamId": "internacional",
-          "pts": "38",
-          "pj": "36",
-          "dif": "−8",
+          "team": "Grêmio",
+          "teamId": "gremio",
+          "pts": "41",
+          "pj": "37",
+          "dif": "−9",
           "values": {
-            "Pts": "38",
-            "PJ": "36",
-            "G": "9",
+            "Pts": "41",
+            "PJ": "37",
+            "G": "10",
             "E": "11",
             "P": "16",
             "GF": "41",
-            "GC": "49",
-            "Dif": "−8",
+            "GC": "50",
+            "Dif": "−9",
             "Clasificación 2027": ""
           }
         },
@@ -3775,7 +3775,7 @@
         }
       ],
       "sourceUrl": "https://es.wikipedia.org/wiki/Campeonato_Brasile%C3%B1o_de_F%C3%BAtbol_Serie_A_2026",
-      "revision": 176518884
+      "revision": 176524895
     },
     {
       "key": "arg-anual",
@@ -4338,7 +4338,7 @@
         }
       ],
       "sourceUrl": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2026_(Argentina)",
-      "revision": 176515400
+      "revision": 176524030
     },
     {
       "key": "arg-clausura-a",
@@ -4631,7 +4631,7 @@
         }
       ],
       "sourceUrl": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2026_(Argentina)",
-      "revision": 176515400
+      "revision": 176524030
     },
     {
       "key": "arg-clausura-b",
@@ -4924,7 +4924,7 @@
         }
       ],
       "sourceUrl": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2026_(Argentina)",
-      "revision": 176515400
+      "revision": 176524030
     }
   ]
 }
