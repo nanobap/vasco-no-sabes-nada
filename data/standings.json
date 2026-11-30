@@ -1,5 +1,5 @@
 {
-  "fetchedAtUtc": "2026-11-30T00:13:48.968Z",
+  "fetchedAtUtc": "2026-11-30T08:22:18.947Z",
   "source": "Wikipedia (es), CC BY-SA 4.0",
   "tables": [
     {
@@ -3531,17 +3531,17 @@
           "team": "Atlético Mineiro",
           "teamId": "atletico-mineiro",
           "pts": "52",
-          "pj": "36",
-          "dif": "+4",
+          "pj": "37",
+          "dif": "+2",
           "values": {
             "Pts": "52",
-            "PJ": "36",
+            "PJ": "37",
             "G": "14",
             "E": "10",
-            "P": "12",
+            "P": "13",
             "GF": "45",
-            "GC": "41",
-            "Dif": "+4",
+            "GC": "43",
+            "Dif": "+2",
             "Clasificación 2027": "Fase de grupos de la Copa Sudamericana"
           }
         },
@@ -3566,6 +3566,25 @@
         },
         {
           "pos": 10,
+          "team": "Vasco da Gama",
+          "teamId": "vasco",
+          "pts": "50",
+          "pj": "37",
+          "dif": "−3",
+          "values": {
+            "Pts": "50",
+            "PJ": "37",
+            "G": "14",
+            "E": "8",
+            "P": "15",
+            "GF": "49",
+            "GC": "52",
+            "Dif": "−3",
+            "Clasificación 2027": ""
+          }
+        },
+        {
+          "pos": 11,
           "team": "São Paulo",
           "teamId": "sao-paulo",
           "pts": "48",
@@ -3580,25 +3599,6 @@
             "GF": "43",
             "GC": "42",
             "Dif": "+1",
-            "Clasificación 2027": ""
-          }
-        },
-        {
-          "pos": 11,
-          "team": "Vasco da Gama",
-          "teamId": "vasco",
-          "pts": "47",
-          "pj": "36",
-          "dif": "−5",
-          "values": {
-            "Pts": "47",
-            "PJ": "36",
-            "G": "13",
-            "E": "8",
-            "P": "15",
-            "GF": "47",
-            "GC": "52",
-            "Dif": "−5",
             "Clasificación 2027": ""
           }
         },
@@ -3775,7 +3775,7 @@
         }
       ],
       "sourceUrl": "https://es.wikipedia.org/wiki/Campeonato_Brasile%C3%B1o_de_F%C3%BAtbol_Serie_A_2026",
-      "revision": 176524895
+      "revision": 176527373
     },
     {
       "key": "arg-anual",
@@ -4338,7 +4338,7 @@
         }
       ],
       "sourceUrl": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2026_(Argentina)",
-      "revision": 176524030
+      "revision": 176526446
     },
     {
       "key": "arg-clausura-a",
@@ -4631,7 +4631,7 @@
         }
       ],
       "sourceUrl": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2026_(Argentina)",
-      "revision": 176524030
+      "revision": 176526446
     },
     {
       "key": "arg-clausura-b",
@@ -4924,7 +4924,7 @@
         }
       ],
       "sourceUrl": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2026_(Argentina)",
-      "revision": 176524030
+      "revision": 176526446
     }
   ]
 }
