@@ -1,5 +1,5 @@
 {
-  "fetchedAtUtc": "2026-12-09T04:47:37.606Z",
+  "fetchedAtUtc": "2026-12-09T20:56:09.298Z",
   "source": "Wikipedia (es), CC BY-SA 4.0",
   "tables": [
     {
@@ -312,7 +312,7 @@
         }
       ],
       "sourceUrl": "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_2026",
-      "revision": 176662072
+      "revision": 176670668
     },
     {
       "key": "uru-clausura",
@@ -624,7 +624,7 @@
         }
       ],
       "sourceUrl": "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_2026",
-      "revision": 176662072
+      "revision": 176670668
     },
     {
       "key": "uru-apertura",
@@ -936,7 +936,7 @@
         }
       ],
       "sourceUrl": "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_2026",
-      "revision": 176662072
+      "revision": 176670668
     },
     {
       "key": "uru-descenso",
@@ -1247,7 +1247,7 @@
         }
       ],
       "sourceUrl": "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_2026",
-      "revision": 176662072
+      "revision": 176670668
     },
     {
       "key": "ucl-liga",
@@ -1330,14 +1330,14 @@
           "pos": 4,
           "team": "Como",
           "teamId": "como",
-          "pts": "12",
-          "pj": "5",
+          "pts": "13",
+          "pj": "6",
           "dif": "+14",
           "values": {
-            "Pts": "12",
-            "PJ": "5",
+            "Pts": "13",
+            "PJ": "6",
             "G": "4",
-            "E": "0",
+            "E": "1",
             "P": "1",
             "GF": "20",
             "GC": "6",
@@ -1347,6 +1347,25 @@
         },
         {
           "pos": 5,
+          "team": "Real Betis",
+          "teamId": "betis",
+          "pts": "13",
+          "pj": "6",
+          "dif": "+4",
+          "values": {
+            "Pts": "13",
+            "PJ": "6",
+            "G": "4",
+            "E": "1",
+            "P": "1",
+            "GF": "10",
+            "GC": "6",
+            "Dif": "+4",
+            "Clasificación": ""
+          }
+        },
+        {
+          "pos": 6,
           "team": "Liverpool",
           "teamId": "liverpool-eng",
           "pts": "12",
@@ -1361,25 +1380,6 @@
             "GF": "17",
             "GC": "10",
             "Dif": "+7",
-            "Clasificación": ""
-          }
-        },
-        {
-          "pos": 6,
-          "team": "Real Betis",
-          "teamId": "betis",
-          "pts": "12",
-          "pj": "5",
-          "dif": "+4",
-          "values": {
-            "Pts": "12",
-            "PJ": "5",
-            "G": "4",
-            "E": "0",
-            "P": "1",
-            "GF": "10",
-            "GC": "6",
-            "Dif": "+4",
             "Clasificación": ""
           }
         },
@@ -1613,6 +1613,25 @@
         },
         {
           "pos": 19,
+          "team": "Shakhtar Donetsk",
+          "teamId": "shakhtar",
+          "pts": "7",
+          "pj": "6",
+          "dif": "+2",
+          "values": {
+            "Pts": "7",
+            "PJ": "6",
+            "G": "2",
+            "E": "1",
+            "P": "3",
+            "GF": "7",
+            "GC": "5",
+            "Dif": "+2",
+            "Clasificación": ""
+          }
+        },
+        {
+          "pos": 20,
           "team": "Stuttgart",
           "teamId": "stuttgart",
           "pts": "7",
@@ -1631,7 +1650,7 @@
           }
         },
         {
-          "pos": 20,
+          "pos": 21,
           "team": "Atlético de Madrid",
           "teamId": "atletico-madrid",
           "pts": "7",
@@ -1650,7 +1669,7 @@
           }
         },
         {
-          "pos": 21,
+          "pos": 22,
           "team": "Viking",
           "teamId": "viking",
           "pts": "7",
@@ -1669,7 +1688,7 @@
           }
         },
         {
-          "pos": 22,
+          "pos": 23,
           "team": "Napoli",
           "teamId": "napoli",
           "pts": "7",
@@ -1688,7 +1707,7 @@
           }
         },
         {
-          "pos": 23,
+          "pos": 24,
           "team": "Leipzig",
           "teamId": "leipzig",
           "pts": "7",
@@ -1707,7 +1726,7 @@
           }
         },
         {
-          "pos": 24,
+          "pos": 25,
           "team": "Bodø/Glimt",
           "teamId": "bodo-glimt",
           "pts": "7",
@@ -1722,11 +1741,11 @@
             "GF": "5",
             "GC": "9",
             "Dif": "−4",
-            "Clasificación": ""
+            "Clasificación": "Eliminado de la competición"
           }
         },
         {
-          "pos": 25,
+          "pos": 26,
           "team": "Roma",
           "teamId": "roma",
           "pts": "6",
@@ -1741,11 +1760,11 @@
             "GF": "12",
             "GC": "10",
             "Dif": "+2",
-            "Clasificación": "Eliminado de la competición"
+            "Clasificación": ""
           }
         },
         {
-          "pos": 26,
+          "pos": 27,
           "team": "LASK Linz",
           "teamId": "lask",
           "pts": "6",
@@ -1764,7 +1783,7 @@
           }
         },
         {
-          "pos": 27,
+          "pos": 28,
           "team": "Porto",
           "teamId": "porto",
           "pts": "6",
@@ -1779,25 +1798,6 @@
             "GF": "7",
             "GC": "7",
             "Dif": "0",
-            "Clasificación": ""
-          }
-        },
-        {
-          "pos": 28,
-          "team": "Shakhtar Donetsk",
-          "teamId": "shakhtar",
-          "pts": "4",
-          "pj": "5",
-          "dif": "−1",
-          "values": {
-            "Pts": "4",
-            "PJ": "5",
-            "G": "1",
-            "E": "1",
-            "P": "3",
-            "GF": "4",
-            "GC": "5",
-            "Dif": "−1",
             "Clasificación": ""
           }
         },
@@ -1939,23 +1939,23 @@
           "team": "Slovan Bratislava",
           "teamId": "slovan-bratislava",
           "pts": "0",
-          "pj": "5",
-          "dif": "−18",
+          "pj": "6",
+          "dif": "−21",
           "values": {
             "Pts": "0",
-            "PJ": "5",
+            "PJ": "6",
             "G": "0",
             "E": "0",
-            "P": "5",
+            "P": "6",
             "GF": "1",
-            "GC": "19",
-            "Dif": "−18",
+            "GC": "22",
+            "Dif": "−21",
             "Clasificación": ""
           }
         }
       ],
       "sourceUrl": "https://es.wikipedia.org/wiki/Liga_de_Campeones_de_la_UEFA_2026-27",
-      "revision": 176665260
+      "revision": 176674718
     },
     {
       "key": "uel-liga",
@@ -3775,7 +3775,7 @@
         }
       ],
       "sourceUrl": "https://es.wikipedia.org/wiki/Campeonato_Brasile%C3%B1o_de_F%C3%BAtbol_Serie_A_2026",
-      "revision": 176631849
+      "revision": 176674491
     },
     {
       "key": "arg-anual",
