@@ -1,5 +1,5 @@
 {
-  "fetchedAtUtc": "2026-12-11T05:52:20.918Z",
+  "fetchedAtUtc": "2026-12-11T23:28:39.895Z",
   "source": "Wikipedia (es), CC BY-SA 4.0",
   "tables": [
     {
@@ -1998,44 +1998,82 @@
         },
         {
           "pos": 2,
-          "team": "Bournemouth",
-          "teamId": "bournemouth",
+          "team": "Bayer Leverkusen",
+          "teamId": "leverkusen",
           "pts": "15",
-          "pj": "5",
-          "dif": "+10",
+          "pj": "6",
+          "dif": "+13",
           "values": {
             "Pts": "15",
-            "PJ": "5",
+            "PJ": "6",
             "G": "5",
             "E": "0",
-            "P": "0",
-            "GF": "13",
-            "GC": "3",
-            "Dif": "+10",
+            "P": "1",
+            "GF": "14",
+            "GC": "1",
+            "Dif": "+13",
             "Clasificación": ""
           }
         },
         {
           "pos": 3,
-          "team": "Ferencváros",
-          "teamId": "ferencvaros",
-          "pts": "13",
-          "pj": "5",
-          "dif": "+8",
+          "team": "Benfica",
+          "teamId": "benfica",
+          "pts": "15",
+          "pj": "6",
+          "dif": "+11",
           "values": {
-            "Pts": "13",
-            "PJ": "5",
-            "G": "4",
-            "E": "1",
-            "P": "0",
-            "GF": "11",
-            "GC": "3",
-            "Dif": "+8",
+            "Pts": "15",
+            "PJ": "6",
+            "G": "5",
+            "E": "0",
+            "P": "1",
+            "GF": "19",
+            "GC": "8",
+            "Dif": "+11",
             "Clasificación": ""
           }
         },
         {
           "pos": 4,
+          "team": "Bournemouth",
+          "teamId": "bournemouth",
+          "pts": "15",
+          "pj": "6",
+          "dif": "+9",
+          "values": {
+            "Pts": "15",
+            "PJ": "6",
+            "G": "5",
+            "E": "0",
+            "P": "1",
+            "GF": "15",
+            "GC": "6",
+            "Dif": "+9",
+            "Clasificación": ""
+          }
+        },
+        {
+          "pos": 5,
+          "team": "Ferencváros",
+          "teamId": "ferencvaros",
+          "pts": "13",
+          "pj": "6",
+          "dif": "+7",
+          "values": {
+            "Pts": "13",
+            "PJ": "6",
+            "G": "4",
+            "E": "1",
+            "P": "1",
+            "GF": "12",
+            "GC": "5",
+            "Dif": "+7",
+            "Clasificación": ""
+          }
+        },
+        {
+          "pos": 6,
           "team": "NEC Nijmegen",
           "teamId": "nec",
           "pts": "13",
@@ -2054,45 +2092,26 @@
           }
         },
         {
-          "pos": 5,
-          "team": "Bayer Leverkusen",
-          "teamId": "leverkusen",
-          "pts": "12",
-          "pj": "5",
-          "dif": "+9",
-          "values": {
-            "Pts": "12",
-            "PJ": "5",
-            "G": "4",
-            "E": "0",
-            "P": "1",
-            "GF": "10",
-            "GC": "1",
-            "Dif": "+9",
-            "Clasificación": ""
-          }
-        },
-        {
-          "pos": 6,
-          "team": "Benfica",
-          "teamId": "benfica",
-          "pts": "12",
-          "pj": "5",
-          "dif": "+6",
-          "values": {
-            "Pts": "12",
-            "PJ": "5",
-            "G": "4",
-            "E": "0",
-            "P": "1",
-            "GF": "13",
-            "GC": "7",
-            "Dif": "+6",
-            "Clasificación": ""
-          }
-        },
-        {
           "pos": 7,
+          "team": "Union Saint-Gilloise",
+          "teamId": "union-sg",
+          "pts": "12",
+          "pj": "6",
+          "dif": "+8",
+          "values": {
+            "Pts": "12",
+            "PJ": "6",
+            "G": "3",
+            "E": "3",
+            "P": "0",
+            "GF": "14",
+            "GC": "6",
+            "Dif": "+8",
+            "Clasificación": ""
+          }
+        },
+        {
+          "pos": 8,
           "team": "AZ Alkmaar",
           "teamId": "az",
           "pts": "12",
@@ -2107,25 +2126,6 @@
             "GF": "12",
             "GC": "6",
             "Dif": "+6",
-            "Clasificación": ""
-          }
-        },
-        {
-          "pos": 8,
-          "team": "Union Saint-Gilloise",
-          "teamId": "union-sg",
-          "pts": "11",
-          "pj": "5",
-          "dif": "+8",
-          "values": {
-            "Pts": "11",
-            "PJ": "5",
-            "G": "3",
-            "E": "2",
-            "P": "0",
-            "GF": "12",
-            "GC": "4",
-            "Dif": "+8",
             "Clasificación": ""
           }
         },
@@ -2172,22 +2172,41 @@
           "team": "Beşiktaş",
           "teamId": "besiktas",
           "pts": "10",
-          "pj": "5",
-          "dif": "+4",
+          "pj": "6",
+          "dif": "0",
           "values": {
             "Pts": "10",
-            "PJ": "5",
+            "PJ": "6",
             "G": "3",
             "E": "1",
-            "P": "1",
+            "P": "2",
             "GF": "13",
-            "GC": "9",
-            "Dif": "+4",
+            "GC": "13",
+            "Dif": "0",
             "Clasificación": ""
           }
         },
         {
           "pos": 12,
+          "team": "Salzburgo",
+          "teamId": "salzburg",
+          "pts": "10",
+          "pj": "6",
+          "dif": "−2",
+          "values": {
+            "Pts": "10",
+            "PJ": "6",
+            "G": "3",
+            "E": "1",
+            "P": "2",
+            "GF": "6",
+            "GC": "8",
+            "Dif": "−2",
+            "Clasificación": ""
+          }
+        },
+        {
+          "pos": 13,
           "team": "Crystal Palace",
           "teamId": "crystal-palace",
           "pts": "9",
@@ -2206,7 +2225,26 @@
           }
         },
         {
-          "pos": 13,
+          "pos": 14,
+          "team": "Milan",
+          "teamId": "milan",
+          "pts": "9",
+          "pj": "6",
+          "dif": "+2",
+          "values": {
+            "Pts": "9",
+            "PJ": "6",
+            "G": "3",
+            "E": "0",
+            "P": "3",
+            "GF": "11",
+            "GC": "9",
+            "Dif": "+2",
+            "Clasificación": ""
+          }
+        },
+        {
+          "pos": 15,
           "team": "Anderlecht",
           "teamId": "anderlecht",
           "pts": "9",
@@ -2225,7 +2263,26 @@
           }
         },
         {
-          "pos": 14,
+          "pos": 16,
+          "team": "Viktoria Plzen",
+          "teamId": "plzen",
+          "pts": "9",
+          "pj": "6",
+          "dif": "+1",
+          "values": {
+            "Pts": "9",
+            "PJ": "6",
+            "G": "3",
+            "E": "0",
+            "P": "3",
+            "GF": "10",
+            "GC": "9",
+            "Dif": "+1",
+            "Clasificación": ""
+          }
+        },
+        {
+          "pos": 17,
           "team": "Rennes",
           "teamId": "rennes",
           "pts": "9",
@@ -2240,11 +2297,30 @@
             "GF": "7",
             "GC": "7",
             "Dif": "0",
+            "Clasificación": "Clasificados para la ronda preliminar (no cabeza de serie)"
+          }
+        },
+        {
+          "pos": 18,
+          "team": "Lyon",
+          "teamId": "lyon",
+          "pts": "9",
+          "pj": "6",
+          "dif": "−1",
+          "values": {
+            "Pts": "9",
+            "PJ": "6",
+            "G": "2",
+            "E": "3",
+            "P": "1",
+            "GF": "8",
+            "GC": "9",
+            "Dif": "−1",
             "Clasificación": ""
           }
         },
         {
-          "pos": 15,
+          "pos": 19,
           "team": "Celtic",
           "teamId": "celtic",
           "pts": "9",
@@ -2263,64 +2339,64 @@
           }
         },
         {
-          "pos": 16,
+          "pos": 20,
+          "team": "Real Sociedad",
+          "teamId": "real-sociedad",
+          "pts": "8",
+          "pj": "6",
+          "dif": "+5",
+          "values": {
+            "Pts": "8",
+            "PJ": "6",
+            "G": "2",
+            "E": "2",
+            "P": "2",
+            "GF": "13",
+            "GC": "8",
+            "Dif": "+5",
+            "Clasificación": ""
+          }
+        },
+        {
+          "pos": 21,
+          "team": "Levski Sofia",
+          "teamId": "levski",
+          "pts": "8",
+          "pj": "6",
+          "dif": "0",
+          "values": {
+            "Pts": "8",
+            "PJ": "6",
+            "G": "2",
+            "E": "2",
+            "P": "2",
+            "GF": "7",
+            "GC": "7",
+            "Dif": "0",
+            "Clasificación": ""
+          }
+        },
+        {
+          "pos": 22,
           "team": "Sunderland",
           "teamId": "sunderland",
           "pts": "8",
-          "pj": "5",
-          "dif": "0",
+          "pj": "6",
+          "dif": "−3",
           "values": {
             "Pts": "8",
-            "PJ": "5",
+            "PJ": "6",
             "G": "2",
             "E": "2",
-            "P": "1",
-            "GF": "5",
-            "GC": "5",
-            "Dif": "0",
-            "Clasificación": ""
-          }
-        },
-        {
-          "pos": 17,
-          "team": "Lyon",
-          "teamId": "lyon",
-          "pts": "8",
-          "pj": "5",
-          "dif": "−1",
-          "values": {
-            "Pts": "8",
-            "PJ": "5",
-            "G": "2",
-            "E": "2",
-            "P": "1",
-            "GF": "6",
-            "GC": "7",
-            "Dif": "−1",
-            "Clasificación": "Clasificados para la ronda preliminar (no cabeza de serie)"
-          }
-        },
-        {
-          "pos": 18,
-          "team": "Levski Sofia",
-          "teamId": "levski",
-          "pts": "7",
-          "pj": "5",
-          "dif": "0",
-          "values": {
-            "Pts": "7",
-            "PJ": "5",
-            "G": "2",
-            "E": "1",
             "P": "2",
-            "GF": "4",
-            "GC": "4",
-            "Dif": "0",
+            "GF": "5",
+            "GC": "8",
+            "Dif": "−3",
             "Clasificación": ""
           }
         },
         {
-          "pos": 19,
+          "pos": 23,
           "team": "Dinamo Zagreb",
           "teamId": "dinamo-zagreb",
           "pts": "7",
@@ -2339,26 +2415,7 @@
           }
         },
         {
-          "pos": 20,
-          "team": "Salzburgo",
-          "teamId": "salzburg",
-          "pts": "7",
-          "pj": "5",
-          "dif": "−3",
-          "values": {
-            "Pts": "7",
-            "PJ": "5",
-            "G": "2",
-            "E": "1",
-            "P": "2",
-            "GF": "5",
-            "GC": "8",
-            "Dif": "−3",
-            "Clasificación": ""
-          }
-        },
-        {
-          "pos": 21,
+          "pos": 24,
           "team": "Marsella",
           "teamId": "marseille",
           "pts": "7",
@@ -2377,78 +2434,21 @@
           }
         },
         {
-          "pos": 22,
-          "team": "Viktoria Plzen",
-          "teamId": "plzen",
-          "pts": "6",
-          "pj": "5",
-          "dif": "0",
-          "values": {
-            "Pts": "6",
-            "PJ": "5",
-            "G": "2",
-            "E": "0",
-            "P": "3",
-            "GF": "7",
-            "GC": "7",
-            "Dif": "0",
-            "Clasificación": ""
-          }
-        },
-        {
-          "pos": 23,
-          "team": "Milan",
-          "teamId": "milan",
-          "pts": "6",
-          "pj": "5",
-          "dif": "−1",
-          "values": {
-            "Pts": "6",
-            "PJ": "5",
-            "G": "2",
-            "E": "0",
-            "P": "3",
-            "GF": "8",
-            "GC": "9",
-            "Dif": "−1",
-            "Clasificación": ""
-          }
-        },
-        {
-          "pos": 24,
-          "team": "OFI Creta",
-          "teamId": "ofi",
-          "pts": "6",
-          "pj": "5",
-          "dif": "−1",
-          "values": {
-            "Pts": "6",
-            "PJ": "5",
-            "G": "2",
-            "E": "0",
-            "P": "3",
-            "GF": "6",
-            "GC": "7",
-            "Dif": "−1",
-            "Clasificación": ""
-          }
-        },
-        {
           "pos": 25,
           "team": "Torreense",
           "teamId": "torreense",
           "pts": "6",
-          "pj": "5",
-          "dif": "−3",
+          "pj": "6",
+          "dif": "−4",
           "values": {
             "Pts": "6",
-            "PJ": "5",
+            "PJ": "6",
             "G": "2",
             "E": "0",
-            "P": "3",
-            "GF": "8",
-            "GC": "11",
-            "Dif": "−3",
+            "P": "4",
+            "GF": "10",
+            "GC": "14",
+            "Dif": "−4",
             "Clasificación": "Eliminado de la competición"
           }
         },
@@ -2492,20 +2492,20 @@
         },
         {
           "pos": 28,
-          "team": "Real Sociedad",
-          "teamId": "real-sociedad",
-          "pts": "5",
-          "pj": "5",
-          "dif": "+4",
+          "team": "OFI Creta",
+          "teamId": "ofi",
+          "pts": "6",
+          "pj": "6",
+          "dif": "−6",
           "values": {
-            "Pts": "5",
-            "PJ": "5",
-            "G": "1",
-            "E": "2",
-            "P": "2",
-            "GF": "10",
-            "GC": "6",
-            "Dif": "+4",
+            "Pts": "6",
+            "PJ": "6",
+            "G": "2",
+            "E": "0",
+            "P": "4",
+            "GF": "7",
+            "GC": "13",
+            "Dif": "−6",
             "Clasificación": ""
           }
         },
@@ -2530,25 +2530,44 @@
         },
         {
           "pos": 30,
-          "team": "Sparta Praga",
-          "teamId": "sparta-praha",
-          "pts": "4",
-          "pj": "5",
-          "dif": "−2",
+          "team": "Lech Poznań",
+          "teamId": "lech",
+          "pts": "5",
+          "pj": "6",
+          "dif": "−9",
           "values": {
-            "Pts": "4",
-            "PJ": "5",
+            "Pts": "5",
+            "PJ": "6",
             "G": "1",
-            "E": "1",
+            "E": "2",
             "P": "3",
-            "GF": "8",
-            "GC": "10",
-            "Dif": "−2",
+            "GF": "6",
+            "GC": "15",
+            "Dif": "−9",
             "Clasificación": ""
           }
         },
         {
           "pos": 31,
+          "team": "Sparta Praga",
+          "teamId": "sparta-praha",
+          "pts": "4",
+          "pj": "6",
+          "dif": "−3",
+          "values": {
+            "Pts": "4",
+            "PJ": "6",
+            "G": "1",
+            "E": "1",
+            "P": "4",
+            "GF": "8",
+            "GC": "11",
+            "Dif": "−3",
+            "Clasificación": ""
+          }
+        },
+        {
+          "pos": 32,
           "team": "Celta de Vigo",
           "teamId": "celta",
           "pts": "4",
@@ -2567,7 +2586,7 @@
           }
         },
         {
-          "pos": 32,
+          "pos": 33,
           "team": "Sturm Graz",
           "teamId": "sturm-graz",
           "pts": "4",
@@ -2586,40 +2605,21 @@
           }
         },
         {
-          "pos": 33,
+          "pos": 34,
           "team": "Lillestrøm",
           "teamId": "lillestrom",
-          "pts": "2",
-          "pj": "5",
+          "pts": "3",
+          "pj": "6",
           "dif": "−8",
           "values": {
-            "Pts": "2",
-            "PJ": "5",
+            "Pts": "3",
+            "PJ": "6",
             "G": "0",
-            "E": "2",
+            "E": "3",
             "P": "3",
-            "GF": "2",
-            "GC": "10",
+            "GF": "5",
+            "GC": "13",
             "Dif": "−8",
-            "Clasificación": ""
-          }
-        },
-        {
-          "pos": 34,
-          "team": "Lech Poznań",
-          "teamId": "lech",
-          "pts": "2",
-          "pj": "5",
-          "dif": "−10",
-          "values": {
-            "Pts": "2",
-            "PJ": "5",
-            "G": "0",
-            "E": "2",
-            "P": "3",
-            "GF": "4",
-            "GC": "14",
-            "Dif": "−10",
             "Clasificación": ""
           }
         },
@@ -2663,7 +2663,7 @@
         }
       ],
       "sourceUrl": "https://es.wikipedia.org/wiki/Liga_Europa_de_la_UEFA_2026-27",
-      "revision": 176689422
+      "revision": 176701878
     },
     {
       "key": "uecl-liga",
@@ -2689,23 +2689,42 @@
           "pos": 1,
           "team": "Monaco",
           "teamId": "monaco",
-          "pts": "12",
-          "pj": "4",
+          "pts": "13",
+          "pj": "5",
           "dif": "+7",
           "values": {
-            "Pts": "12",
-            "PJ": "4",
+            "Pts": "13",
+            "PJ": "5",
             "G": "4",
-            "E": "0",
+            "E": "1",
             "P": "0",
-            "GF": "10",
-            "GC": "3",
+            "GF": "12",
+            "GC": "5",
             "Dif": "+7",
             "Clasificación 2026-27": "Clasificado a los octavos de final"
           }
         },
         {
           "pos": 2,
+          "team": "Sint-Truidense",
+          "teamId": null,
+          "pts": "13",
+          "pj": "5",
+          "dif": "+7",
+          "values": {
+            "Pts": "13",
+            "PJ": "5",
+            "G": "4",
+            "E": "1",
+            "P": "0",
+            "GF": "8",
+            "GC": "1",
+            "Dif": "+7",
+            "Clasificación 2026-27": ""
+          }
+        },
+        {
+          "pos": 3,
           "team": "Trabzonspor",
           "teamId": "trabzonspor",
           "pts": "12",
@@ -2724,7 +2743,7 @@
           }
         },
         {
-          "pos": 3,
+          "pos": 4,
           "team": "Friburgo",
           "teamId": "freiburg",
           "pts": "12",
@@ -2743,26 +2762,26 @@
           }
         },
         {
-          "pos": 4,
+          "pos": 5,
           "team": "Brighton & Hove Albion",
           "teamId": "brighton",
-          "pts": "10",
-          "pj": "4",
+          "pts": "11",
+          "pj": "5",
           "dif": "+9",
           "values": {
-            "Pts": "10",
-            "PJ": "4",
+            "Pts": "11",
+            "PJ": "5",
             "G": "3",
-            "E": "1",
+            "E": "2",
             "P": "0",
-            "GF": "9",
-            "GC": "0",
+            "GF": "11",
+            "GC": "2",
             "Dif": "+9",
             "Clasificación 2026-27": ""
           }
         },
         {
-          "pos": 5,
+          "pos": 6,
           "team": "Atalanta",
           "teamId": "atalanta",
           "pts": "10",
@@ -2781,7 +2800,7 @@
           }
         },
         {
-          "pos": 6,
+          "pos": 7,
           "team": "Lugano",
           "teamId": "lugano",
           "pts": "10",
@@ -2795,25 +2814,6 @@
             "P": "1",
             "GF": "12",
             "GC": "7",
-            "Dif": "+5",
-            "Clasificación 2026-27": ""
-          }
-        },
-        {
-          "pos": 7,
-          "team": "Sint-Truidense",
-          "teamId": null,
-          "pts": "10",
-          "pj": "4",
-          "dif": "+5",
-          "values": {
-            "Pts": "10",
-            "PJ": "4",
-            "G": "3",
-            "E": "1",
-            "P": "0",
-            "GF": "6",
-            "GC": "1",
             "Dif": "+5",
             "Clasificación 2026-27": ""
           }
@@ -2861,41 +2861,22 @@
           "team": "Ajax",
           "teamId": "ajax",
           "pts": "9",
-          "pj": "4",
-          "dif": "+10",
+          "pj": "5",
+          "dif": "+8",
           "values": {
             "Pts": "9",
-            "PJ": "4",
+            "PJ": "5",
             "G": "3",
             "E": "0",
-            "P": "1",
+            "P": "2",
             "GF": "13",
-            "GC": "3",
-            "Dif": "+10",
+            "GC": "5",
+            "Dif": "+8",
             "Clasificación 2026-27": ""
           }
         },
         {
           "pos": 11,
-          "team": "Twente",
-          "teamId": "twente",
-          "pts": "9",
-          "pj": "4",
-          "dif": "+5",
-          "values": {
-            "Pts": "9",
-            "PJ": "4",
-            "G": "3",
-            "E": "0",
-            "P": "1",
-            "GF": "9",
-            "GC": "4",
-            "Dif": "+5",
-            "Clasificación 2026-27": ""
-          }
-        },
-        {
-          "pos": 12,
           "team": "Panathinaikos",
           "teamId": "panathinaikos",
           "pts": "9",
@@ -2914,7 +2895,64 @@
           }
         },
         {
+          "pos": 12,
+          "team": "Twente",
+          "teamId": "twente",
+          "pts": "9",
+          "pj": "5",
+          "dif": "+4",
+          "values": {
+            "Pts": "9",
+            "PJ": "5",
+            "G": "3",
+            "E": "0",
+            "P": "2",
+            "GF": "9",
+            "GC": "5",
+            "Dif": "+4",
+            "Clasificación 2026-27": ""
+          }
+        },
+        {
           "pos": 13,
+          "team": "Nordsjælland",
+          "teamId": "nordsjaelland",
+          "pts": "8",
+          "pj": "5",
+          "dif": "+3",
+          "values": {
+            "Pts": "8",
+            "PJ": "5",
+            "G": "2",
+            "E": "2",
+            "P": "1",
+            "GF": "10",
+            "GC": "7",
+            "Dif": "+3",
+            "Clasificación 2026-27": ""
+          }
+        },
+        {
+          "pos": 14,
+          "team": "AGF Aarhus",
+          "teamId": null,
+          "pts": "8",
+          "pj": "5",
+          "dif": "+3",
+          "values": {
+            "Pts": "8",
+            "PJ": "5",
+            "G": "2",
+            "E": "2",
+            "P": "1",
+            "GF": "6",
+            "GC": "3",
+            "Dif": "+3",
+            "Clasificación 2026-27": ""
+          }
+        },
+        {
+          "pos": 15,
           "team": "Copenhague",
           "teamId": "copenhagen",
           "pts": "8",
@@ -2933,7 +2971,7 @@
           }
         },
         {
-          "pos": 14,
+          "pos": 16,
           "team": "Estrella Roja",
           "teamId": "red-star",
           "pts": "8",
@@ -2952,26 +2990,45 @@
           }
         },
         {
-          "pos": 15,
-          "team": "Mjällby",
-          "teamId": "mjallby",
-          "pts": "7",
-          "pj": "4",
-          "dif": "+3",
+          "pos": 17,
+          "team": "Egnatia",
+          "teamId": "egnatia",
+          "pts": "8",
+          "pj": "5",
+          "dif": "+1",
           "values": {
-            "Pts": "7",
-            "PJ": "4",
+            "Pts": "8",
+            "PJ": "5",
             "G": "2",
-            "E": "1",
+            "E": "2",
+            "P": "1",
+            "GF": "7",
+            "GC": "6",
+            "Dif": "+1",
+            "Clasificación 2026-27": "Clasificado a la ronda preliminar (no cabeza de serie)"
+          }
+        },
+        {
+          "pos": 18,
+          "team": "Gent",
+          "teamId": "gent",
+          "pts": "8",
+          "pj": "5",
+          "dif": "0",
+          "values": {
+            "Pts": "8",
+            "PJ": "5",
+            "G": "2",
+            "E": "2",
             "P": "1",
             "GF": "5",
-            "GC": "2",
-            "Dif": "+3",
+            "GC": "5",
+            "Dif": "0",
             "Clasificación 2026-27": ""
           }
         },
         {
-          "pos": 16,
+          "pos": 19,
           "team": "Sporting Braga",
           "teamId": null,
           "pts": "7",
@@ -2990,7 +3047,26 @@
           }
         },
         {
-          "pos": 17,
+          "pos": 20,
+          "team": "Mjällby",
+          "teamId": "mjallby",
+          "pts": "7",
+          "pj": "5",
+          "dif": "+2",
+          "values": {
+            "Pts": "7",
+            "PJ": "5",
+            "G": "2",
+            "E": "1",
+            "P": "2",
+            "GF": "5",
+            "GC": "3",
+            "Dif": "+2",
+            "Clasificación 2026-27": ""
+          }
+        },
+        {
+          "pos": 21,
           "team": "Midtjylland",
           "teamId": "midtjylland",
           "pts": "7",
@@ -3005,68 +3081,30 @@
             "GF": "8",
             "GC": "8",
             "Dif": "0",
-            "Clasificación 2026-27": "Clasificado a la ronda preliminar (no cabeza de serie)"
+            "Clasificación 2026-27": ""
           }
         },
         {
-          "pos": 18,
+          "pos": 22,
           "team": "Hajduk Split",
           "teamId": "hajduk",
           "pts": "6",
-          "pj": "4",
-          "dif": "−1",
+          "pj": "5",
+          "dif": "−5",
           "values": {
             "Pts": "6",
-            "PJ": "4",
+            "PJ": "5",
             "G": "2",
             "E": "0",
-            "P": "2",
+            "P": "3",
             "GF": "3",
-            "GC": "4",
-            "Dif": "−1",
+            "GC": "8",
+            "Dif": "−5",
             "Clasificación 2026-27": ""
           }
         },
         {
-          "pos": 19,
-          "team": "AGF Aarhus",
-          "teamId": null,
-          "pts": "5",
-          "pj": "4",
-          "dif": "+2",
-          "values": {
-            "Pts": "5",
-            "PJ": "4",
-            "G": "1",
-            "E": "2",
-            "P": "1",
-            "GF": "5",
-            "GC": "3",
-            "Dif": "+2",
-            "Clasificación 2026-27": ""
-          }
-        },
-        {
-          "pos": 20,
-          "team": "Nordsjælland",
-          "teamId": "nordsjaelland",
-          "pts": "5",
-          "pj": "4",
-          "dif": "−1",
-          "values": {
-            "Pts": "5",
-            "PJ": "4",
-            "G": "1",
-            "E": "2",
-            "P": "1",
-            "GF": "6",
-            "GC": "7",
-            "Dif": "−1",
-            "Clasificación 2026-27": ""
-          }
-        },
-        {
-          "pos": 21,
+          "pos": 23,
           "team": "Jablonec",
           "teamId": "jablonec",
           "pts": "5",
@@ -3080,44 +3118,6 @@
             "P": "2",
             "GF": "5",
             "GC": "6",
-            "Dif": "−1",
-            "Clasificación 2026-27": ""
-          }
-        },
-        {
-          "pos": 22,
-          "team": "Egnatia",
-          "teamId": "egnatia",
-          "pts": "5",
-          "pj": "4",
-          "dif": "−1",
-          "values": {
-            "Pts": "5",
-            "PJ": "4",
-            "G": "1",
-            "E": "2",
-            "P": "1",
-            "GF": "4",
-            "GC": "5",
-            "Dif": "−1",
-            "Clasificación 2026-27": ""
-          }
-        },
-        {
-          "pos": 23,
-          "team": "Gent",
-          "teamId": "gent",
-          "pts": "5",
-          "pj": "4",
-          "dif": "−1",
-          "values": {
-            "Pts": "5",
-            "PJ": "4",
-            "G": "1",
-            "E": "2",
-            "P": "1",
-            "GF": "2",
-            "GC": "3",
             "Dif": "−1",
             "Clasificación 2026-27": ""
           }
@@ -3200,44 +3200,82 @@
         },
         {
           "pos": 28,
-          "team": "Borac Banja Luka",
-          "teamId": "borac",
-          "pts": "3",
-          "pj": "4",
-          "dif": "−2",
-          "values": {
-            "Pts": "3",
-            "PJ": "4",
-            "G": "1",
-            "E": "0",
-            "P": "3",
-            "GF": "5",
-            "GC": "7",
-            "Dif": "−2",
-            "Clasificación 2026-27": ""
-          }
-        },
-        {
-          "pos": 29,
-          "team": "Thun",
-          "teamId": "thun",
-          "pts": "3",
-          "pj": "4",
+          "team": "Heart of Midlothian",
+          "teamId": null,
+          "pts": "4",
+          "pj": "5",
           "dif": "−4",
           "values": {
-            "Pts": "3",
-            "PJ": "4",
+            "Pts": "4",
+            "PJ": "5",
             "G": "1",
-            "E": "0",
+            "E": "1",
             "P": "3",
-            "GF": "3",
-            "GC": "7",
+            "GF": "5",
+            "GC": "9",
             "Dif": "−4",
             "Clasificación 2026-27": ""
           }
         },
         {
+          "pos": 29,
+          "team": "Pafos",
+          "teamId": "pafos",
+          "pts": "4",
+          "pj": "5",
+          "dif": "−5",
+          "values": {
+            "Pts": "4",
+            "PJ": "5",
+            "G": "1",
+            "E": "1",
+            "P": "3",
+            "GF": "4",
+            "GC": "9",
+            "Dif": "−5",
+            "Clasificación 2026-27": ""
+          }
+        },
+        {
           "pos": 30,
+          "team": "Borac Banja Luka",
+          "teamId": "borac",
+          "pts": "3",
+          "pj": "5",
+          "dif": "−3",
+          "values": {
+            "Pts": "3",
+            "PJ": "5",
+            "G": "1",
+            "E": "0",
+            "P": "4",
+            "GF": "5",
+            "GC": "8",
+            "Dif": "−3",
+            "Clasificación 2026-27": ""
+          }
+        },
+        {
+          "pos": 31,
+          "team": "Thun",
+          "teamId": "thun",
+          "pts": "3",
+          "pj": "5",
+          "dif": "−5",
+          "values": {
+            "Pts": "3",
+            "PJ": "5",
+            "G": "1",
+            "E": "0",
+            "P": "4",
+            "GF": "5",
+            "GC": "10",
+            "Dif": "−5",
+            "Clasificación 2026-27": ""
+          }
+        },
+        {
+          "pos": 32,
           "team": "Inter Club d'Escaldes",
           "teamId": null,
           "pts": "3",
@@ -3256,7 +3294,7 @@
           }
         },
         {
-          "pos": 31,
+          "pos": 33,
           "team": "Riga",
           "teamId": "riga",
           "pts": "3",
@@ -3275,7 +3313,7 @@
           }
         },
         {
-          "pos": 32,
+          "pos": 34,
           "team": "Lincoln Red Imps",
           "teamId": "lincoln",
           "pts": "3",
@@ -3294,59 +3332,21 @@
           }
         },
         {
-          "pos": 33,
+          "pos": 35,
           "team": "Kauno Žalgiris",
           "teamId": "kauno-zalgiris",
           "pts": "3",
-          "pj": "4",
-          "dif": "−8",
+          "pj": "5",
+          "dif": "−10",
           "values": {
             "Pts": "3",
-            "PJ": "4",
+            "PJ": "5",
             "G": "1",
             "E": "0",
-            "P": "3",
-            "GF": "3",
-            "GC": "11",
-            "Dif": "−8",
-            "Clasificación 2026-27": ""
-          }
-        },
-        {
-          "pos": 34,
-          "team": "Heart of Midlothian",
-          "teamId": null,
-          "pts": "1",
-          "pj": "4",
-          "dif": "−5",
-          "values": {
-            "Pts": "1",
-            "PJ": "4",
-            "G": "0",
-            "E": "1",
-            "P": "3",
+            "P": "4",
             "GF": "4",
-            "GC": "9",
-            "Dif": "−5",
-            "Clasificación 2026-27": ""
-          }
-        },
-        {
-          "pos": 35,
-          "team": "Pafos",
-          "teamId": "pafos",
-          "pts": "1",
-          "pj": "4",
-          "dif": "−6",
-          "values": {
-            "Pts": "1",
-            "PJ": "4",
-            "G": "0",
-            "E": "1",
-            "P": "3",
-            "GF": "3",
-            "GC": "9",
-            "Dif": "−6",
+            "GC": "14",
+            "Dif": "−10",
             "Clasificación 2026-27": ""
           }
         },
@@ -3371,7 +3371,7 @@
         }
       ],
       "sourceUrl": "https://es.wikipedia.org/wiki/Liga_Conferencia_de_la_UEFA_2026-27",
-      "revision": 176689315
+      "revision": 176703483
     },
     {
       "key": "bra-tabla",
@@ -4338,7 +4338,7 @@
         }
       ],
       "sourceUrl": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2026_(Argentina)",
-      "revision": 176677225
+      "revision": 176700104
     },
     {
       "key": "arg-clausura-a",
@@ -4631,7 +4631,7 @@
         }
       ],
       "sourceUrl": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2026_(Argentina)",
-      "revision": 176677225
+      "revision": 176700104
     },
     {
       "key": "arg-clausura-b",
@@ -4924,7 +4924,7 @@
         }
       ],
       "sourceUrl": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2026_(Argentina)",
-      "revision": 176677225
+      "revision": 176700104
     }
   ]
 }
