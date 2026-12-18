@@ -1,5 +1,5 @@
 {
-  "fetchedAtUtc": "2026-12-18T05:20:55.659Z",
+  "fetchedAtUtc": "2026-12-18T12:43:42.388Z",
   "source": "Wikipedia (es), CC BY-SA 4.0",
   "tables": [
     {
@@ -3317,17 +3317,17 @@
           "team": "Kauno Žalgiris",
           "teamId": "kauno-zalgiris",
           "pts": "3",
-          "pj": "5",
-          "dif": "−10",
+          "pj": "6",
+          "dif": "−13",
           "values": {
             "Pts": "3",
-            "PJ": "5",
+            "PJ": "6",
             "G": "1",
             "E": "0",
-            "P": "4",
+            "P": "5",
             "GF": "4",
-            "GC": "14",
-            "Dif": "−10",
+            "GC": "17",
+            "Dif": "−13",
             "Clasificación 2026-27": ""
           }
         },
@@ -3371,7 +3371,7 @@
         }
       ],
       "sourceUrl": "https://es.wikipedia.org/wiki/Liga_Conferencia_de_la_UEFA_2026-27",
-      "revision": 176796158
+      "revision": 176803630
     },
     {
       "key": "bra-tabla",
