@@ -1,0 +1,4 @@
+:HL["/vasco-no-sabes-nada/_next/static/chunks/3kp1m03xr0max.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"mQ9Lm3vlU_y2Cc_SWospn","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
